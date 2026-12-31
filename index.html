@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#28143f">
+<title>Our Little Universe ✨ | Aaditya & Yuna</title>
+<style>
+:root{--ink:#fff7ff;--muted:#eadcf4;--pink:#ff9acb;--lilac:#c9a6ff;--deep:#20102f;--glass:rgba(255,255,255,.105)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;background:radial-gradient(ellipse at 15% 10%,#693d83 0,transparent 34%),radial-gradient(ellipse at 90% 40%,#56316e 0,transparent 35%),linear-gradient(145deg,#170d2c,#321842 55%,#1a1030);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(2px 2px at 20% 30%,white 50%,transparent 60%),radial-gradient(1px 1px at 70% 20%,white 50%,transparent 60%),radial-gradient(2px 2px at 80% 75%,white 50%,transparent 60%),radial-gradient(1px 1px at 35% 80%,white 50%,transparent 60%);background-size:190px 170px,230px 210px,260px 240px,180px 190px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.8}}@keyframes float{50%{transform:translateY(-13px) rotate(2deg)}}@keyframes pulse{50%{transform:scale(1.06)}}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:12px clamp(14px,4vw,42px);background:#1c102bd9;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff20}
+.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--pink)}nav{display:flex;gap:8px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:.82rem;padding:8px 10px;border-radius:20px}nav a:hover{background:#ffffff18;color:white}
+button,.button{border:0;border-radius:999px;padding:12px 18px;background:linear-gradient(100deg,#ff9acb,#c7a2ff);color:#32143f;font-weight:800;cursor:pointer;box-shadow:0 8px 24px #10071b55;transition:.2s}button:hover,.button:hover{transform:translateY(-2px);filter:brightness(1.08)}button.secondary{background:#ffffff16;color:white;border:1px solid #ffffff35;box-shadow:none}
+main{width:min(100% - 28px,1000px);margin:auto}.scene{min-height:88vh;display:grid;place-items:center;padding:70px 0;position:relative}.panel{width:100%;max-width:850px;text-align:center;padding:clamp(24px,5vw,52px);border:1px solid #ffffff27;background:linear-gradient(145deg,#ffffff17,#ffffff08);border-radius:30px;box-shadow:0 24px 80px #0c061b55;backdrop-filter:blur(12px);animation:rise .8s both}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;color:#ffd1e8;font-size:.72rem;font-weight:800}.title{font-size:clamp(2.4rem,7vw,5.5rem);line-height:1.02;margin:14px 0;background:linear-gradient(90deg,#fff,#ffb5d8,#d5baff);-webkit-background-clip:text;background-clip:text;color:transparent}.subtitle{color:var(--muted);font-size:clamp(1rem,2.3vw,1.2rem);line-height:1.7;max-width:650px;margin:14px auto 25px}
+.duo{display:flex;justify-content:center;align-items:end;gap:clamp(8px,5vw,50px);margin:25px auto 30px}.animal{font-size:clamp(5rem,17vw,9rem);filter:drop-shadow(0 15px 14px #10051d66);animation:float 3s ease-in-out infinite}.animal:nth-child(2){animation-delay:-1.5s}.name-tag{font-size:.9rem;color:#ffe0f0;font-weight:800;margin-top:4px}
+.sparkle{position:absolute;color:#ffd6ef;font-size:1.3rem;animation:pulse 2.5s infinite}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin:12px 0;color:#ffe2f2}h3{color:#ffd4eb}.story-grid,.memory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:26px;text-align:left}.story-card,.memory-card{padding:20px;border-radius:22px;background:#ffffff10;border:1px solid #ffffff20}.story-card .emoji{font-size:2.7rem}.story-card p,.memory-card p{color:var(--muted);line-height:1.6}.memory-card{min-height:190px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;overflow:hidden}.memory-card img{width:100%;height:145px;object-fit:cover;border-radius:14px}.memory-card .placeholder{font-size:2.8rem}.memory-card input{max-width:100%;font-size:.78rem;margin-top:8px}
+.letter{max-width:680px;margin:25px auto 0;text-align:left;white-space:pre-line;line-height:1.9;color:#fff0f8;background:#ffffff10;border:1px solid #ffffff28;border-radius:22px;padding:clamp(20px,4vw,34px);font-family:Georgia,serif;font-size:1.05rem}
+.gift{font-size:6rem;display:inline-block;animation:float 2s infinite;cursor:pointer}.hidden{display:none!important}.reveal{margin:22px auto;padding:22px;border-radius:22px;background:#ffffff12;border:1px solid #ffffff2a;max-width:570px;animation:rise .7s both}
+.final-year{font-size:clamp(4rem,15vw,9rem);font-weight:900;letter-spacing:-.06em;background:linear-gradient(90deg,#ffacd4,#d4b5ff,#fff);color:transparent;background-clip:text}
+footer{text-align:center;color:#d9c7e7;padding:35px 12px 55px;font-size:.85rem}.tiny{font-size:.82rem;color:#d8c8e8}.music-status{font-size:.8rem;color:#eadcf4;margin-top:10px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}.piece{position:absolute;top:-20px;font-size:20px;animation:fall 4s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:600px){nav a{font-size:.72rem;padding:7px 6px}header{gap:8px}.brand{font-size:.9rem}.scene{min-height:80vh;padding:48px 0}.panel{border-radius:23px}}
+</style>
+</head>
+<body>
+<header><div class="brand">✨ OUR LITTLE <span>UNIVERSE</span></div><nav><a href="#story">Story</a><a href="#memories">Memories</a><a href="#letter">Letter</a><a href="#finale">2027</a></nav><button class="secondary" id="musicBtn" aria-label="Toggle music">♫ Music: Off</button></header>
+<div id="confetti"></div>
+<main>
+<section class="scene" id="home"><span class="sparkle" style="top:18%;left:10%">✦</span><span class="sparkle" style="top:28%;right:8%">✧</span><div class="panel">
+<div class="eyebrow">A little surprise, made with love</div><div class="duo"><div><div class="animal">🐻</div><div class="name-tag">Aaditya</div></div><div><div class="animal">🐰</div><div class="name-tag">Yuna</div></div></div>
+<h1 class="title">Our Little<br>Universe</h1><p class="subtitle">Some stories are made of stars, tiny adventures, and memories we never want to forget. This one is ours.</p>
+<div class="actions"><button onclick="document.querySelector('#story').scrollIntoView({behavior:'smooth'})">Open our story ✨</button><button class="secondary" onclick="toggleMusic()">Play a little melody ♫</button></div><div class="music-status" id="musicStatus">An original gentle melody is ready when you are.</div>
+</div></section>
+<section class="scene" id="story"><div class="panel"><div class="eyebrow">Chapter one · Once upon a time</div><h2>Two little hearts, one big adventure</h2><div class="duo"><div class="animal">🐻</div><div class="animal">🐰</div></div><p class="subtitle">A curious bear named Aaditya wandered into a glowing garden. There, beneath a sky full of stars, he met a kind little bunny named Yuna. And just like that, an ordinary day became a story worth remembering.</p>
+<div class="story-grid"><div class="story-card"><div class="emoji">🌷</div><h3>A new chapter</h3><p>Every hello can become the beginning of something beautiful.</p></div><div class="story-card"><div class="emoji">🌙</div><h3>Little adventures</h3><p>From silly conversations to quiet moments, the smallest things can mean the most.</p></div><div class="story-card"><div class="emoji">⭐</div><h3>Side by side</h3><p>May we keep choosing kindness, honesty, laughter and understanding.</p></div></div>
+<div class="actions"><button class="secondary" onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">Visit our memory garden →</button></div></div></section>
+<section class="scene" id="memories"><div class="panel"><div class="eyebrow">Chapter two · The memory garden</div><h2>Little moments, big meaning 📸</h2><p class="subtitle">Add your favourite photos before publishing. Replace the sample memory cards with pictures that tell your story.</p>
+<div class="memory-grid" id="memoryGrid">
+<div class="memory-card"><div class="placeholder">🌸</div><h3>Our favourite day</h3><p>A moment worth keeping close.</p></div>
+<div class="memory-card"><div class="placeholder">🍓</div><h3>Our silly moments</h3><p>The laughs that made an ordinary day brighter.</p></div>
+<div class="memory-card"><div class="placeholder">🌌</div><h3>Our little universe</h3><p>Every memory has a place in our story.</p></div>
+</div>
+<p class="tiny">To add real photos: put image files in <code>assets/memories/</code> and follow the README instructions. Do not use private photos unless you're comfortable sharing them through the website.</p>
+<div class="actions"><button class="secondary" onclick="document.querySelector('#gift').scrollIntoView({behavior:'smooth'})">Find the secret gift →</button></div></div></section>
+<section class="scene" id="gift"><div class="panel"><div class="eyebrow">Chapter three · A little surprise</div><h2>There's something for you...</h2><p class="subtitle">Yuna, tap the gift. A tiny surprise is waiting inside.</p><button class="secondary gift" id="giftBtn" aria-label="Open the gift">🎁</button><div id="giftReveal" class="reveal hidden"><div style="font-size:3rem">💗</div><h2 style="font-size:2rem">You are a lovely part of my story.</h2><p class="subtitle">Thank you for the memories, the smiles, and all the little moments that made this year special. Here's to more kindness, laughter and beautiful days ahead.</p><button onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Read your letter 💌</button></div></div></section>
+<section class="scene" id="letter"><div class="panel"><div class="eyebrow">Chapter four · A letter from Aaditya</div><h2>For my Yuna 💌</h2><div class="letter">Dear Yuna,
+
+As 2026 comes to an end, I wanted to make something a little different for you — a tiny universe filled with memories, smiles and a few words from my heart.
+
+Thank you for being part of my year. I hope you remember the happy moments, the silly conversations and all the little things that made our days special.
+
+No year is perfect, and we may not always understand everything the same way. But I hope the year ahead brings us more patience, honesty, care and reasons to smile.
+
+May 2027 be gentle with you. May your dreams grow, your efforts bring you closer to everything you want, and may you always find reasons to be proud of yourself.
+
+Keep being your lovely, unique self.
+
+Happy New Year, Yuna. ❤️
+
+With lots of warmth,
+Aaditya 🐻</div><p class="tiny">You can edit this letter directly in <code>index.html</code> before publishing.</p><div class="actions"><button class="secondary" onclick="document.querySelector('#finale').scrollIntoView({behavior:'smooth'})">One last surprise →</button></div></div></section>
+<section class="scene" id="finale"><div class="panel"><div class="eyebrow">Chapter five · A new beginning</div><div class="duo"><div class="animal">🐻</div><div class="animal">🐰</div></div><div class="final-year">2027</div><h2>Another chapter awaits ✨</h2><p class="subtitle">May the new year bring you happiness, courage, good health, new adventures and dreams coming true. Here's to a fresh page and many more beautiful memories.</p><div class="actions"><button onclick="celebrate()">Make a wish together ✨</button><button class="secondary" onclick="window.scrollTo({top:0,behavior:'smooth'})">Read our story again ↺</button></div><p class="tiny" style="margin-top:24px">Made with care by Aaditya, for Yuna. 💗</p></div></section>
+</main>
+<footer>Under the same sky, here's to new beginnings. ✨<br><span class="tiny">Our Little Universe · Aaditya & Yuna</span></footer>
+<script>
+// Original soft instrumental-style tones generated in your browser; no external music file or paid service.
+let audioCtx=null, master=null, musicTimer=null, noteIndex=0, musicOn=false;
+const notes=[261.63,329.63,392,329.63,293.66,349.23,440,392];
+function playNote(freq,when,duration=.75){if(!audioCtx||!master)return;const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,when);g.gain.exponentialRampToValueAtTime(.055,when+.12);g.gain.exponentialRampToValueAtTime(.0001,when+duration);o.connect(g);g.connect(master);o.start(when);o.stop(when+duration+.03)}
+function toggleMusic(){if(!audioCtx){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){document.getElementById('musicStatus').textContent='Audio is not supported in this browser.';return}audioCtx=new AC();master=audioCtx.createGain();master.gain.value=.48;master.connect(audioCtx.destination)}
+if(musicOn){clearInterval(musicTimer);musicOn=false;document.getElementById('musicBtn').textContent='♫ Music: Off';document.getElementById('musicStatus').textContent='Melody paused.';return}
+audioCtx.resume();musicOn=true;document.getElementById('musicBtn').textContent='♫ Music: On';document.getElementById('musicStatus').textContent='A soft original melody is playing.';playNote(notes[noteIndex++%notes.length],audioCtx.currentTime,1.1);musicTimer=setInterval(()=>{if(musicOn){const n=notes[noteIndex++%notes.length];playNote(n,audioCtx.currentTime,.95);if(noteIndex%4===0)playNote(n/2,audioCtx.currentTime,.95)}},850)}
+document.getElementById('musicBtn').addEventListener('click',toggleMusic);
+document.getElementById('giftBtn').addEventListener('click',()=>{document.getElementById('giftReveal').classList.remove('hidden');document.getElementById('giftBtn').textContent='💝';burst()});
+function burst(){const box=document.getElementById('confetti');for(let i=0;i<32;i++){const s=document.createElement('span');s.className='piece';s.textContent=['💗','✨','🌸','⭐'][Math.floor(Math.random()*4)];s.style.left=Math.random()*100+'%';s.style.animationDelay=Math.random()*.7+'s';box.appendChild(s);setTimeout(()=>s.remove(),4800)}}
+function celebrate(){burst();document.querySelector('#finale h2').textContent='Your wish is on its way! 💫';}
+</script>
+</body></html>
